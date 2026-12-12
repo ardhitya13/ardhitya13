@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 ## 👨‍💻 About Me
 
 ```
-🎯 Active 4th semester student at Politeknik Negeri Batam with a strong passion for technology
+🎯 Active 5th semester student at Politeknik Negeri Batam with a strong passion for technology
 🌐 Web Developer focused on building modern, responsive, and useful websites
 🌱 Continuously learning and improving my frontend and backend development skills
 💡 Enjoy exploring new technologies and turning ideas into real projects
@@ -39,7 +39,7 @@ Here are some ideas to get you started:
 
 <div align="center">
   
-**4th Semester Student at Politeknik Negeri Batam | Web Developer | Mobile Legends Enthusiast**
+**5th Semester Student at Politeknik Negeri Batam | Web Developer | Mobile Legends Enthusiast**
 
 💻 Passionate about creating clean, responsive, and functional web applications  
 🎮 Enjoy spending free time playing **Mobile Legends**  
